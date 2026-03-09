@@ -1,0 +1,182 @@
+.promo-banner {
+  background-color: black;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.promo-content h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+  font-weight: bold;
+  margin: 0 20px;
+ width: 900px;
+  text-align: left;
+}
+
+
+.red, .orange, .blue, .teal {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  display: inline-block;
+}
+
+
+.double-underline::after {
+  bottom: -6px; 
+}
+
+.double-underline::before {
+  bottom: -12px; 
+}
+
+
+
+.red {
+  background-image: url('/src/assets/red (1).jpg');
+}
+.orange {
+  background-image: url('/src/assets/red (2).jpg');
+}
+.blue {
+  background-image: url('/src/assets/red (3).jpg');
+}
+.teal {
+  background-image: url('/src/assets/red (4).jpg');
+}
+
+
+.has-gif {
+  cursor: pointer;
+  font-weight: bold;
+  position: relative;
+}
+
+
+#gif-overlay {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: none;
+  z-index: 9999;
+}
+
+#gif-overlay img {
+  max-width: 400px;
+
+}
+
+.underline {
+  position: relative;
+  display: inline-block;
+}
+.underline::after,
+.underline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: white;
+}
+.underline::after { bottom: -6px; }
+.underline::before { bottom: -12px; }
+
+
+
+.promo-content h2 {
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: #ccc;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #000; 
+  color: #fff;
+  padding: 80px 30px;
+  gap: 20px;
+}
+
+.footer .arrow {
+  font-size: 2.5rem;
+  color: #fff;
+  margin-right: 10px;
+}
+
+.footer p .award {
+  text-align: left;
+  font-size: 10px;
+}
+
+
+.promo-footer .badge img {
+  height: 80px;
+  width: auto;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+
+.badge img {
+  height: 80px;
+  object-fit: contain;
+}
+
+
+
+@media (max-width: 768px) {
+  .promo-banner {
+    padding: 40px 16px;
+    text-align: center;
+  }
+
+  .promo-content h1 {
+    font-size: 2rem;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .promo-content h2 {
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .footer .arrow {
+    font-size: 2rem;
+    margin: 0;
+  }
+
+  .footer p .award {
+    font-size: 12px;
+    text-align: center;
+  }
+
+  .promo-footer .badge img,
+  .badge img {
+    height: 60px;
+  }
+
+  #gif-overlay img {
+    max-width: 90vw;
+  }
+}

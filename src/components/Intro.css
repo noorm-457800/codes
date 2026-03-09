@@ -1,0 +1,21 @@
+.promo-footer {
+  background-color: #ffffff;
+  color: black;
+  padding: 60px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.promo-text {
+  max-width: 800px;
+  text-align: left;
+  line-height: 1.2;
+  font-size: 1.2rem;
+  border-bottom: 1px solid black;
+}
+
+.promo-text p {
+  margin-bottom: 24px;
+}

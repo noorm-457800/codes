@@ -1,0 +1,77 @@
+.testimonial-section {
+  text-align: center;
+  background-color: black;
+  color: white;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+}
+
+.section-title {
+  font-size: 28px;
+  margin-bottom: 40px;
+  color: white;
+}
+
+.testimonial-swiper {
+  padding-bottom: 60px;
+}
+
+.testimonial-card {
+  border-radius: 12px;
+  padding: 40px 30px;
+  text-align: left;
+}
+
+.company {
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 4px;
+}
+
+.tagline {
+  font-size: 14px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.feedback {
+  font-size: 16px;
+  color: white;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.author {
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.read-more {
+  font-size: 14px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.quote-btn-wrapper {
+  margin-top: 20px;
+}
+
+.quote-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border: 2px solid #222;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.quote-btn:hover {
+  background-color: #222;
+  color: #fff;
+}

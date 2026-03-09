@@ -1,0 +1,142 @@
+.services-section {
+  background: white;
+  color: black;
+  padding: 60px 40px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.services-heading {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #000000;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.services-container {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.services-tabs {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+}
+
+.services-tabs .tab {
+  position: relative;
+  padding: 12px 20px 12px 40px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #444; 
+  transition: all 0.3s ease;
+}
+
+.services-tabs .tab::before {
+  content: "→";
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: transparent;
+  transition: color 0.3s ease;
+}
+
+
+
+
+.services-tabs .tab.active {
+  
+  color: #000;
+  padding-left: 50px; 
+}
+
+.services-tabs .tab.active::before {
+  color: #050505;
+}
+.services-content {
+  flex: 2;
+}
+
+.services-content .content {
+  display: none;
+  animation: fadeIn 0.3s ease;
+}
+
+.services-content .content.active {
+  display: block;
+}
+
+.services-content img {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 20px;
+  border-radius: none;
+}
+
+.services-content p {
+  margin-bottom: 16px;
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 18px;
+  border: 2px solid #fff;
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.read-more:hover {
+  background: #fff;
+  color: #000;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+@media (max-width: 768px) {
+  .services-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .services-heading {
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+
+  .services-tabs .tab {
+    font-size: 1rem;
+    padding: 10px 16px 10px 36px;
+  }
+
+  .services-tabs .tab.active {
+    padding-left: 46px;
+  }
+
+  .services-content img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .services-content p {
+    font-size: 1rem;
+  }
+
+  .read-more {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+}

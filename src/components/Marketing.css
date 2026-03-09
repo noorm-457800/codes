@@ -1,0 +1,134 @@
+
+.wrapper {
+  background-image: url("../assets/marketing-bg-optimized.jpg"); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  padding: 180px 40px;
+  font-family: 'Segoe UI', sans-serif;
+  border: none;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 50px 50px;
+}
+
+.content {
+  max-width: 1200px;
+  width: 100%;
+  text-align: left;
+}
+
+
+.heading {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: white;
+}
+
+
+.readBtn {
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+  padding: 12px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 40px;
+  position: absolute;
+  right: 100px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.readBtn:hover {
+  background-color: white;
+  color: black;
+}
+
+
+.iconGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.iconItem {
+  width: 140px;
+  height: 140px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ 
+  border-radius: 10px;
+  transition: transform 0.3s ease, border 0.3s ease;
+}
+
+
+.iconItem:hover {
+  transform: scale(1.05);
+  border: 2px solid white;
+  box-sizing: border-box;
+}
+
+
+.service-img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.iconItem:hover .service-img {
+  transform: scale(1.1);
+}
+
+
+
+@media (max-width: 768px) {
+  .wrapper {
+    padding: 40px 20px;
+    margin: 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    text-align: center;
+  }
+
+  .content {
+    text-align: center;
+  }
+
+  .heading {
+    font-size: 2rem;
+    margin-bottom: 16px;
+  }
+
+  .readBtn {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+  }
+
+  .iconGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .iconItem {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto;
+  }
+
+  .service-img {
+    width: 60px;
+    height: 60px;
+  }
+}
